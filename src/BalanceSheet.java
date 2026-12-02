@@ -13,7 +13,7 @@ public class BalanceSheet {
     }
     public void showBalanceSheet(){
         System.out.println("TotalPaid amount  ="+ totalPaid);
-        System.out.println("TotalExpanse="+ totalExpanse);
+        System.out.println("TotalExpanse ="+ totalExpanse);
         for (User user: balances.keySet()){
             double amount= balances.get(user);
             if(amount>0){
