@@ -17,10 +17,10 @@ public class BalanceSheet {
         for (User user: balances.keySet()){
             double amount= balances.get(user);
             if(amount>0){
-                System.out.println(user.getName()+" paid amount to me "+amount);
+                System.out.println(user.getName()+" paid amount to me ="+amount);
             }
             else {
-                System.out.println(user.getName()+" got amount to me "+-1*amount);
+                System.out.println(user.getName()+" got amount to me ="+-1*amount);
             }
         }
     }
